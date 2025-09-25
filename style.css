@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee); 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  background: #fff0f6; 
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(255, 182, 193, 0.4); 
+  width: 320px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #d16ba5; 
+}
+
+.login-container input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #f8a5c2; 
+  border-radius: 10px;
+  background-color: #fff; 
+  font-size: 14px;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #d16ba5; 
+  box-shadow: 0 0 6px rgba(209, 107, 165, 0.4);
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #f78fb3; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+  background: #f3a7c1; 
+}
+
+#error-message {
+  color: #d63031; 
+  margin-top: 15px;
+  font-size: 14px;
+}
+ body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee); /* Fondo degradado pastel */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .welcome-container {
+      background: #fff0f6; /* Fondo rosado muy suave */
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0px 6px 20px rgba(255, 182, 193, 0.4);
+      width: 350px;
+      text-align: center;
+    }
+
+    .welcome-container h2 {
+      color: #d16ba5; /* Rosa fuerte pastel */
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .welcome-container p {
+      color: #555;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .welcome-container button {
+      padding: 12px 20px;
+      background: #f78fb3;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .welcome-container button:hover {
+      background: #f3a7c1;
+    }
